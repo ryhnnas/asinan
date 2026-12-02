@@ -95,10 +95,10 @@ export default function Hero({ onOpenLightbox }) {
               </a>
 
               <a
-                href="#portofolio"
+                href="#menu"
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-white hover:bg-[#FFF3E2] text-[#2A1508] border-2 border-[#F7D794] hover:border-[#FF9A00] font-bold px-6 py-3 sm:py-3.5 text-sm sm:text-base transition-all"
               >
-                <span>Lihat Portofolio Rasa</span>
+                <span>Lihat Menu & Varian</span>
                 <ArrowDownRight className="w-5 h-5 text-[#EE6200]" />
               </a>
             </div>

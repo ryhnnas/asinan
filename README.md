@@ -1,6 +1,6 @@
-# Asinan Buah Mantap by Salty Sours — Brand Portfolio
+# Asinan Buah Mantap by Salty Sours
 
-Website portofolio resmi untuk **Asinan Buah Mantap by Salty Sours**, brand kuliner segar yang menghadirkan buah-buahan pilihan dalam perpaduan cita rasa asinan khas.
+Website resmi **Asinan Buah Mantap by Salty Sours**, brand kuliner segar yang menghadirkan buah-buahan pilihan dalam perpaduan cita rasa asinan khas.
 
 ## Tech Stack
 
@@ -12,7 +12,7 @@ Website portofolio resmi untuk **Asinan Buah Mantap by Salty Sours**, brand kuli
 ## Fitur Utama
 
 - **Hero & Brand Story**: Profil lengkap *Asinan Buah Mantap by Salty Sours* dengan palet warna khas (`#EE6200`, `#FF9A00`, `#F7D794`, `#FBA17E`).
-- **Portofolio Varian & Kemasan**: Filter kategori interaktif (*Kuah Pedas Segar*, *Kuah Kiamboy & Jeruk*, *Sharing Box & Acara*) dengan pratinjau lightbox.
+- **Menu Varian & Kemasan**: Filter kategori interaktif (*Kuah Pedas Segar*, *Kuah Kiamboy & Jeruk*, *Sharing Box & Acara*) dengan pratinjau lightbox.
 - **Identitas Rasa Salty Sours**: Eksplorasi dua racikan kuah khas dan daftar bahan buah segar pilihan.
 - **Galeri Bento & `#TestiReal`**: Dokumentasi produk asli, showcase pesanan acara, serta ulasan dan bukti chat pelanggan asli.
 - **Responsif Mobile & Desktop**: Dioptimalkan untuk layar ponsel hingga desktop.

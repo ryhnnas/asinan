@@ -44,7 +44,7 @@ export const ABOUT_COPY = {
   eyebrow: 'About Asinan Buah Mantap',
   headline: 'Setiap Cup Memiliki Cerita, Setiap Rasa Punya Keistimewaan.',
   paragraphs: [
-    'Selamat datang di portofolio Asinan Buah Mantap, sebuah brand kuliner yang hadir dengan menghadirkan kesegaran buah-buahan pilihan dalam perpaduan cita rasa asinan yang khas dan menggugah selera.',
+    'Selamat datang di Asinan Buah Mantap, sebuah brand kuliner yang hadir dengan menghadirkan kesegaran buah-buahan pilihan dalam perpaduan cita rasa asinan yang khas dan menggugah selera.',
     'Berawal dari kecintaan terhadap kuliner segar dan keinginan untuk menghadirkan pengalaman menikmati asinan buah yang berbeda, Asinan Buah Mantap tumbuh dengan membawa resep racikan khas yang menjadi identitas tersendiri.',
     'Kami percaya bahwa setiap produk bukan sekadar makanan, tetapi juga tentang kualitas, rasa, kreativitas, dan kepuasan pelanggan.',
     'Dengan mengutamakan bahan baku pilihan, cita rasa yang konsisten, serta inovasi produk, kami terus berkomitmen untuk berkembang dan memperkenalkan Asinan Buah Mantap kepada lebih banyak masyarakat.',
@@ -102,7 +102,7 @@ export const MARQUEE_ITEMS = [
 ];
 
 export const PORTFOLIO_CATEGORIES = [
-  { id: 'semua', label: 'Semua Karya' },
+  { id: 'semua', label: 'Semua Menu' },
   { id: 'pedas', label: 'Kuah Pedas Segar' },
   { id: 'kiamboy', label: 'Kuah Kiamboy & Jeruk' },
   { id: 'kemasan', label: 'Sharing Box & Acara' },

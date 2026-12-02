@@ -16,7 +16,7 @@ export default function PortfolioCatalog({ onOpenLightbox }) {
       : PORTFOLIO_ITEMS.filter((item) => item.category === activeCategory);
 
   return (
-    <section id="portofolio" className="relative bg-[#FFF3E2]">
+    <section id="menu" className="relative bg-[#FFF3E2]">
       <WaveDivider fill="#FFF3E2" className="bg-[#FFFBF2] -mt-1" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16 lg:py-24">
@@ -24,7 +24,7 @@ export default function PortfolioCatalog({ onOpenLightbox }) {
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8 sm:mb-10">
           <div className="max-w-2xl space-y-3">
             <span className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.15em] text-[#EE6200] border border-[#FBA17E]/50">
-              Portofolio Produk & Kemasan
+              Menu & Kemasan
             </span>
             <h2 className="text-2xl sm:text-4xl lg:text-[2.7rem] font-extrabold tracking-tight text-[#2A1508] leading-[1.12]">
               Ragam Varian Buah & Sajian{' '}

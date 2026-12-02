@@ -37,7 +37,7 @@ export default function Footer() {
                 {[
                   ['#beranda', 'Beranda'],
                   ['#tentang', 'Tentang Kami'],
-                  ['#portofolio', 'Varian & Kemasan'],
+                  ['#menu', 'Varian & Kemasan'],
                   ['#racikan', 'Racikan Kuah Khas'],
                   ['#galeri', 'Galeri Produk'],
                   ['#testimoni', 'Testimoni #TestiReal'],

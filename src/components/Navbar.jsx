@@ -6,7 +6,7 @@ import { BrandLogoSticker, WhatsAppIcon } from './BrandAssets';
 
 const NAV_LINKS = [
   { href: '#tentang', label: 'Tentang' },
-  { href: '#portofolio', label: 'Varian & Kemasan' },
+  { href: '#menu', label: 'Varian & Kemasan' },
   { href: '#racikan', label: 'Racikan Khas' },
   { href: '#galeri', label: 'Galeri' },
   { href: '#testimoni', label: 'Testimoni' },
@@ -51,14 +51,9 @@ export default function Navbar() {
           aria-label="Asinan Buah Mantap Beranda"
         >
           <BrandLogoSticker className="h-10 sm:h-12 transition-transform duration-300 group-hover:scale-[1.03]" />
-          <div className="hidden sm:flex flex-col leading-tight border-l border-[#FBA17E]/60 pl-3">
-            <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#EE6200]">
-              by Salty Sours
-            </span>
-            <span className="text-xs font-medium text-[#634230]">
-              Brand Portfolio
-            </span>
-          </div>
+          <span className="hidden sm:inline-block border-l border-[#FBA17E]/60 pl-3 text-[11px] font-bold uppercase tracking-[0.18em] text-[#EE6200]">
+            by Salty Sours
+          </span>
         </a>
 
         {/* Desktop Nav */}
