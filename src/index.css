@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme {
+  --color-chili: #EE6200;
+  --color-mango: #FF9A00;
+  --color-gold: #F7D794;
+  --color-peach: #FBA17E;
+  --color-cream: #FFFBF2;
+  --color-cream-warm: #FFF3E2;
+  --color-espresso: #2A1508;
+  --color-cocoa: #634230;
+  --color-leaf: #5CA904;
+
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FFFBF2;
+    color: #2A1508;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Marquee animation */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 32s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Slow spin for circular brand seal */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 24s linear infinite;
+}
+
+/* Gentle floating motion for decorative fruit badges */
+@keyframes float-gentle {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(3deg);
+  }
+}
+
+.animate-float {
+  animation: float-gentle 5.5s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float-gentle 6.5s ease-in-out 1.4s infinite;
+}
+
+/* Subtle warm gingham pattern matching customer brand tablecloth */
+.bg-gingham-warm {
+  background-color: #FFFBF2;
+  background-image:
+    linear-gradient(90deg, rgba(247, 215, 148, 0.22) 50%, transparent 50%),
+    linear-gradient(rgba(251, 161, 126, 0.14) 50%, transparent 50%);
+  background-size: 36px 36px;
+}
+
+/* Subtle dot pattern */
+.bg-citrus-dots {
+  background-image: radial-gradient(rgba(238, 98, 0, 0.12) 1.5px, transparent 1.5px);
+  background-size: 22px 22px;
+}
+
+/* Sticker die-cut drop shadow */
+.sticker-shadow {
+  filter: drop-shadow(0 6px 14px rgba(42, 21, 8, 0.12));
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF3E2;
+}
+::-webkit-scrollbar-thumb {
+  background: #FBA17E;
+  border-radius: 999px;
+  border: 2px solid #FFF3E2;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #EE6200;
+}
