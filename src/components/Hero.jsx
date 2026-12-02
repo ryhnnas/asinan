@@ -4,6 +4,7 @@ import { ArrowDownRight, Snowflake, CheckCircle2 } from 'lucide-react';
 import {
   BRAND,
   EDITORIAL_MEDIA,
+  HALAL_CERTIFICATE,
   MARQUEE_ITEMS,
   createWhatsAppUrl,
 } from '../data/portfolioData';
@@ -12,6 +13,7 @@ import {
   MangoSticker,
   ChiliSplashSticker,
   CitrusBulletIcon,
+  HalalSealIcon,
   WhatsAppIcon,
 } from './BrandAssets';
 
@@ -103,8 +105,27 @@ export default function Hero({ onOpenLightbox }) {
               </a>
             </div>
 
-            {/* Compact Micro-Trust Highlights */}
-            <div className="pt-2 sm:pt-4 grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-3 max-w-xl">
+            {/* Compact Micro-Trust Highlights (including Halal Certificate) */}
+            <div className="pt-2 sm:pt-4 grid grid-cols-2 gap-2.5 sm:gap-3 max-w-xl">
+              <button
+                type="button"
+                onClick={() =>
+                  onOpenLightbox?.({
+                    src: HALAL_CERTIFICATE.image,
+                    caption: `Sertifikat Halal Resmi ${HALAL_CERTIFICATE.issuer} — No. ${HALAL_CERTIFICATE.number} (Terbit ${HALAL_CERTIFICATE.issuedDate})`,
+                    tag: 'Sertifikat Halal Resmi',
+                  })
+                }
+                className="flex items-start gap-2.5 rounded-2xl bg-emerald-50/90 hover:bg-emerald-100/80 border border-emerald-600/25 px-3.5 py-2.5 sm:py-3 shadow-[0_2px_10px_rgba(21,128,61,0.06)] text-left transition-colors cursor-pointer"
+              >
+                <HalalSealIcon className="w-6 h-6 shrink-0 mt-0.5" />
+                <div className="min-w-0">
+                  <p className="text-xs font-extrabold text-emerald-900">Bersertifikat Halal</p>
+                  <p className="text-[11px] text-emerald-800/80 mt-0.5 truncate">
+                    Klik lihat sertifikat
+                  </p>
+                </div>
+              </button>
               {[
                 { title: 'Buah Segar Pilihan', desc: 'Irisan pas & renyah' },
                 { title: '2 Racikan Kuah Khas', desc: 'Pedas & Kiamboy Segar' },

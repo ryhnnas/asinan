@@ -13,6 +13,16 @@ import testiIbuSaras from '../assets/testi-ibu-saras.jpg';
 import heroAsinan from '../assets/hero-asinan-buah.jpg';
 import craftFruits from '../assets/bahan-buah-segar.jpg';
 import eventSpread from '../assets/sajian-acara-asinan.jpg';
+import sertifikatHalal from '../assets/sertifikat-halal.jpg';
+
+export const HALAL_CERTIFICATE = {
+  image: sertifikatHalal,
+  number: 'ID19410026643910825',
+  issuedDate: '27 Agustus 2025',
+  productType: 'Buah dan sayur dengan pengolahan dan penambahan bahan tambahan pangan',
+  issuer: 'Badan Penyelenggara Jaminan Produk Halal (BPJPH) RI',
+  region: 'Mentok, Bangka Barat, Kepulauan Bangka Belitung',
+};
 
 export const EDITORIAL_MEDIA = {
   heroAsinan,
@@ -90,12 +100,13 @@ export const BRAND_PILLARS = [
 ];
 
 export const MARQUEE_ITEMS = [
+  'BERSERTIFIKAT HALAL',
   'KESEGARAN BUAH PILIHAN',
   'KUAH PEDAS SEGAR',
   'KUAH KIAMBOY KHAS',
   'MANGGA RENYAH',
   'KELENGKENG JUICY',
-  'SALAK & JAMBU AIR',
+  'SALAK & JAMBU CITRA',
   'ANGGUR SEGAR',
   'BY SALTY SOURS',
   'READY HARIAN & ACARA',
@@ -110,17 +121,17 @@ export const PORTFOLIO_CATEGORIES = [
 
 export const PORTFOLIO_ITEMS = [
   {
-    id: 'cup-pedas-mix',
-    title: 'Asinan Mix Buah — Kuah Pedas Segar',
+    id: 'cup-pedas-kelengkeng',
+    title: 'Asinan Kelengkeng — Kuah Pedas',
     category: 'pedas',
     badge: 'Best Seller',
     kuahType: 'Kuah Asinan Pedas',
     packaging: 'Signature Sealed Cup',
-    image: cupPedasSunlight,
-    fruits: ['Jambu Air', 'Mangga', 'Kedondong', 'Kelengkeng'],
+    image: cupPedasKelengkeng,
+    fruits: ['Kelengkeng Kupas', 'Racikan Cabai Segar'],
     description:
-      'Perpaduan aneka buah segar bertekstur renyah dengan siraman kuah asinan merah-oranye khas Salty Sours. Segar, pedas pas, dan bikin ketagihan di cuaca terik.',
-    tasteTags: ['Asam Segar', 'Pedas Nagih', 'Manis Pas'],
+      'Menu paling favorit! Penuh kelengkeng segar tanpa biji yang direndam kuah asinan oranye cerah. Perpaduan manis alami kelengkeng dan pedas-asamnya langsung bikin melek.',
+    tasteTags: ['Manis Juicy', 'Pedas Segar', 'Melimpah'],
     featured: true,
   },
   {
@@ -138,17 +149,17 @@ export const PORTFOLIO_ITEMS = [
     featured: true,
   },
   {
-    id: 'cup-pedas-kelengkeng',
-    title: 'Asinan Kelengkeng — Kuah Pedas',
+    id: 'cup-pedas-mix',
+    title: 'Asinan Mix Buah — Kuah Pedas Segar',
     category: 'pedas',
-    badge: 'Juicy Pick',
+    badge: 'Signature Mix',
     kuahType: 'Kuah Asinan Pedas',
     packaging: 'Signature Sealed Cup',
-    image: cupPedasKelengkeng,
-    fruits: ['Kelengkeng Kupas', 'Racikan Cabai Segar'],
+    image: cupPedasSunlight,
+    fruits: ['Jambu Citra', 'Mangga', 'Salak', 'Kelengkeng'],
     description:
-      'Penuh kelengkeng segar tanpa biji yang direndam kuah asinan oranye cerah. Perpaduan manis alami kelengkeng dan pedas-asamnya langsung bikin melek.',
-    tasteTags: ['Manis Juicy', 'Pedas Segar', 'Melimpah'],
+      'Perpaduan aneka buah segar bertekstur renyah dengan siraman kuah asinan merah-oranye khas Salty Sours. Segar, pedas pas, dan bikin ketagihan di cuaca terik.',
+    tasteTags: ['Asam Segar', 'Pedas Nagih', 'Manis Pas'],
     featured: false,
   },
   {
@@ -234,7 +245,7 @@ export const BROTH_PROFILES = [
     image: cupPedasIce,
     description:
       'Racikan cabai segar pilihan dengan perpaduan rasa asam yang khas, sentuhan manis, dan gurih seimbang. Berwarna oranye-merah alami yang langsung menggugah selera sejak pandangan pertama.',
-    pairing: ['Kelengkeng', 'Salak', 'Jambu Air', 'Kedondong', 'Mangga'],
+    pairing: ['Kelengkeng', 'Salak', 'Jambu Citra', 'Anggur', 'Mangga'],
     servingTip: 'Simpan di kulkas minimal 1 jam sebelum disantap — sensasi dingin + pedas segarnya maksimal!',
     flavorNotes: [
       {
@@ -265,7 +276,7 @@ export const BROTH_PROFILES = [
     image: bowlManggaKiamboy,
     description:
       'Kuah bening kekuningan dengan cita rasa asam-manis khas kiamboy (plum) dan perasan jeruk segar. Ringan, harum, menyegarkan, dan cocok dinikmati semua kalangan.',
-    pairing: ['Mangga Muda', 'Anggur', 'Kelengkeng', 'Nanas', 'Jambu Air'],
+    pairing: ['Mangga Muda', 'Anggur', 'Kelengkeng', 'Jambu Citra', 'Salak'],
     servingTip: 'Tambahkan sedikit irisan cabai jika ingin sentuhan hangat lembut di tengah kesegaran kiamboy.',
     flavorNotes: [
       {
@@ -291,10 +302,9 @@ export const BROTH_PROFILES = [
 export const FRESH_FRUITS = [
   { name: 'Mangga Muda', note: 'Irisan tipis renyah', tone: '#FF9A00' },
   { name: 'Kelengkeng', note: 'Kupas bersih & juicy', tone: '#F7D794' },
-  { name: 'Jambu Air', note: 'Segar & kaya air', tone: '#FBA17E' },
+  { name: 'Jambu Citra', note: 'Manis segar & kaya air', tone: '#FBA17E' },
   { name: 'Salak', note: 'Tekstur krispi nikmat', tone: '#EE6200' },
   { name: 'Anggur Segar', note: 'Manis & meletus di mulut', tone: '#FBA17E' },
-  { name: 'Kedondong', note: 'Asam renyah otentik', tone: '#FF9A00' },
   { name: 'Kiamboy', note: 'Aroma asam-manis khas', tone: '#EE6200' },
   { name: 'Jeruk Kunci', note: 'Wangi citrus menyegarkan', tone: '#F7D794' },
 ];

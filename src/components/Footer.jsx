@@ -4,6 +4,7 @@ import { BRAND, createWhatsAppUrl } from '../data/portfolioData';
 import {
   BrandLogoSticker,
   WaveDivider,
+  HalalBadge,
   WhatsAppIcon,
   TikTokIcon,
 } from './BrandAssets';
@@ -27,6 +28,9 @@ export default function Footer() {
                 Bagi kami, setiap cup memiliki cerita, setiap rasa memiliki keistimewaan,
                 dan setiap pelanggan adalah bagian dari perjalanan kami.
               </p>
+              <a href="#halal" className="inline-block hover:opacity-90 transition-opacity">
+                <HalalBadge variant="dark" />
+              </a>
             </div>
 
             <div className="md:col-span-3 space-y-3">

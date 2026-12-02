@@ -1,12 +1,13 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Quote } from 'lucide-react';
+import { Quote, ShieldCheck, ZoomIn } from 'lucide-react';
 import {
   ABOUT_COPY,
   BRAND_PILLARS,
   EDITORIAL_MEDIA,
+  HALAL_CERTIFICATE,
 } from '../data/portfolioData';
-import { BrandLogoSticker, CitrusSliceIcon } from './BrandAssets';
+import { BrandLogoSticker, CitrusSliceIcon, HalalBadge } from './BrandAssets';
 
 export default function AboutSection({ onOpenLightbox }) {
   return (
@@ -26,7 +27,7 @@ export default function AboutSection({ onOpenLightbox }) {
               <div className="rounded-[1.75rem] sm:rounded-[2.25rem] overflow-hidden border-4 border-white shadow-[0_22px_50px_rgba(42,21,8,0.12)] bg-[#FFF3E2]">
                 <img
                   src={EDITORIAL_MEDIA.craftFruits}
-                  alt="Bahan baku buah segar pilihan Asinan Buah Mantap: mangga, kelengkeng, jambu air, salak, kedondong, jeruk kunci, kiamboy, dan kuah asinan"
+                  alt="Bahan baku buah segar pilihan Asinan Buah Mantap: mangga, kelengkeng, jambu citra, salak, jeruk kunci, kiamboy, dan kuah asinan"
                   className="w-full aspect-[4/3] object-cover hover:scale-[1.03] transition-transform duration-700 cursor-pointer"
                   onClick={() =>
                     onOpenLightbox?.({
@@ -82,8 +83,11 @@ export default function AboutSection({ onOpenLightbox }) {
             transition={{ duration: 0.65 }}
             className="lg:col-span-7 space-y-5 sm:space-y-6"
           >
-            <div className="inline-flex items-center gap-2 rounded-full bg-[#F7D794]/45 px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.15em] text-[#EE6200]">
-              <span>{ABOUT_COPY.eyebrow}</span>
+            <div className="flex flex-wrap items-center gap-3">
+              <div className="inline-flex items-center gap-2 rounded-full bg-[#F7D794]/45 px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.15em] text-[#EE6200]">
+                <span>{ABOUT_COPY.eyebrow}</span>
+              </div>
+              <HalalBadge />
             </div>
 
             <h2 className="text-2xl sm:text-4xl lg:text-[2.6rem] font-extrabold tracking-tight text-[#2A1508] leading-[1.14]">
@@ -155,6 +159,91 @@ export default function AboutSection({ onOpenLightbox }) {
             </motion.div>
           ))}
         </div>
+
+        {/* Official BPJPH Halal Certificate Showcase */}
+        <motion.div
+          id="halal"
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.55 }}
+          className="mt-10 sm:mt-14 rounded-[2rem] bg-gradient-to-br from-emerald-50/90 via-white to-[#FFF3E2]/70 border-2 border-emerald-600/20 p-5 sm:p-8 shadow-[0_14px_36px_rgba(21,128,61,0.08)]"
+        >
+          <div className="grid md:grid-cols-12 gap-6 sm:gap-8 items-center">
+            {/* Certificate Preview Thumbnail */}
+            <div className="md:col-span-4 lg:col-span-3">
+              <button
+                type="button"
+                onClick={() =>
+                  onOpenLightbox?.({
+                    src: HALAL_CERTIFICATE.image,
+                    caption: `Sertifikat Halal Resmi ${HALAL_CERTIFICATE.issuer} — No. ${HALAL_CERTIFICATE.number} (Diterbitkan ${HALAL_CERTIFICATE.issuedDate})`,
+                    tag: 'Sertifikat Halal Resmi',
+                  })
+                }
+                className="group relative block w-full max-w-[230px] mx-auto rounded-2xl overflow-hidden border-4 border-white shadow-[0_14px_30px_rgba(42,21,8,0.14)] bg-white cursor-pointer"
+              >
+                <img
+                  src={HALAL_CERTIFICATE.image}
+                  alt={`Sertifikat Halal Resmi Asinan Buah Mantap Nomor ${HALAL_CERTIFICATE.number}`}
+                  loading="lazy"
+                  className="w-full aspect-[3/4] object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-emerald-950/15 group-hover:bg-emerald-950/35 flex items-center justify-center transition-colors">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-white/95 text-emerald-900 text-xs font-extrabold px-3.5 py-2 shadow-md">
+                    <ZoomIn className="w-3.5 h-3.5" />
+                    Lihat Sertifikat
+                  </span>
+                </div>
+              </button>
+            </div>
+
+            {/* Official Certificate Details */}
+            <div className="md:col-span-8 lg:col-span-9 space-y-4 text-center md:text-left">
+              <div className="inline-flex items-center gap-2 rounded-full bg-emerald-100 text-emerald-900 px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-wider">
+                <ShieldCheck className="w-4 h-4 text-emerald-700" />
+                <span>Terjamin Halal Resmi BPJPH RI</span>
+              </div>
+
+              <h3 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#2A1508] leading-tight">
+                Bersertifikat Halal Resmi — Aman & Tenang Dinikmati Setiap Hari
+              </h3>
+
+              <p className="text-sm sm:text-base text-[#634230] leading-relaxed max-w-2xl mx-auto md:mx-0">
+                Asinan Buah Mantap telah memenuhi ketentuan jaminan produk halal dari{' '}
+                <strong className="text-[#2A1508]">{HALAL_CERTIFICATE.issuer}</strong>,
+                memastikan seluruh bahan baku dan proses pengolahan higienis serta halal.
+              </p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1 text-left">
+                <div className="rounded-2xl bg-white border border-emerald-600/15 px-4 py-3">
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-700">
+                    Nomor Sertifikat
+                  </p>
+                  <p className="text-xs sm:text-sm font-extrabold text-[#2A1508] mt-0.5 break-all">
+                    {HALAL_CERTIFICATE.number}
+                  </p>
+                </div>
+                <div className="rounded-2xl bg-white border border-emerald-600/15 px-4 py-3">
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-700">
+                    Tanggal Terbit
+                  </p>
+                  <p className="text-xs sm:text-sm font-extrabold text-[#2A1508] mt-0.5">
+                    {HALAL_CERTIFICATE.issuedDate}
+                  </p>
+                </div>
+                <div className="rounded-2xl bg-white border border-emerald-600/15 px-4 py-3">
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-700">
+                    Kategori Produk
+                  </p>
+                  <p className="text-xs sm:text-sm font-extrabold text-[#2A1508] mt-0.5">
+                    Olahan Buah & Sayur
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </motion.div>
       </div>
     </section>
   );

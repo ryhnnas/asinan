@@ -193,3 +193,61 @@ export function TikTokIcon({ className = 'w-5 h-5' }) {
     </svg>
   );
 }
+
+/**
+ * Clean Halal Certified Emblem Icon
+ */
+export function HalalSealIcon({ className = 'w-8 h-8' }) {
+  return (
+    <svg viewBox="0 0 48 48" fill="none" className={className} aria-hidden="true">
+      <circle cx="24" cy="24" r="22" fill="#ECFDF3" stroke="#15803D" strokeWidth="2.2" />
+      <circle cx="24" cy="24" r="18" stroke="#15803D" strokeWidth="1" strokeDasharray="3 2.5" strokeOpacity="0.6" />
+      <path
+        d="M17.5 24.5L22 29L31.5 18.5"
+        stroke="#15803D"
+        strokeWidth="3.2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+/**
+ * Reusable Halal Certified Pill / Card Badge
+ */
+export function HalalBadge({ variant = 'light', className = '' }) {
+  if (variant === 'dark') {
+    return (
+      <div
+        className={`inline-flex items-center gap-2.5 rounded-2xl bg-emerald-950/70 border border-emerald-400/35 px-3.5 py-2 ${className}`}
+      >
+        <HalalSealIcon className="w-7 h-7 shrink-0" />
+        <div className="leading-tight">
+          <p className="text-xs font-extrabold tracking-wide text-emerald-300 uppercase">
+            Bersertifikat Halal
+          </p>
+          <p className="text-[11px] text-[#FFFBF2]/75">
+            Bahan pilihan & terjamin halal
+          </p>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div
+      className={`inline-flex items-center gap-2.5 rounded-2xl bg-emerald-50/90 border border-emerald-600/25 px-3.5 py-2 shadow-xs ${className}`}
+    >
+      <HalalSealIcon className="w-8 h-8 shrink-0" />
+      <div className="leading-tight">
+        <p className="text-xs font-extrabold tracking-wide text-emerald-800 uppercase">
+          Bersertifikat Halal
+        </p>
+        <p className="text-[11px] text-emerald-900/75 font-medium">
+          Aman, higienis & terjamin
+        </p>
+      </div>
+    </div>
+  );
+}

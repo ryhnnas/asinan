@@ -175,11 +175,11 @@ export default function FlavorExplorer() {
             </span>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3.5">
+          <div className="flex flex-wrap justify-center gap-2.5 sm:gap-3.5">
             {FRESH_FRUITS.map((fruit) => (
               <div
                 key={fruit.name}
-                className="flex items-center gap-2.5 sm:gap-3 rounded-2xl bg-white border border-[#F7D794]/70 px-3 sm:px-4 py-3 sm:py-3.5 shadow-[0_4px_14px_rgba(42,21,8,0.03)] hover:border-[#EE6200]/50 transition-colors"
+                className="w-[calc(50%-0.35rem)] sm:w-[calc(25%-0.7rem)] flex items-center gap-2.5 sm:gap-3 rounded-2xl bg-white border border-[#F7D794]/70 px-3 sm:px-4 py-3 sm:py-3.5 shadow-[0_4px_14px_rgba(42,21,8,0.03)] hover:border-[#EE6200]/50 transition-colors"
               >
                 <span
                   className="w-3 h-3 sm:w-3.5 sm:h-3.5 rounded-full shrink-0 ring-4 ring-[#FFF3E2]"
